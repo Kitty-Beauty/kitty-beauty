@@ -1,0 +1,7 @@
+{
+  "name": "kitty-beauty",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sitio web profesional para Kitty Beauty",
+  "type": "module"
+}
